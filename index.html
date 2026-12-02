@@ -96,7 +96,7 @@ canvas{display:block;width:100%;height:100%}
  <div class="screen" id="netscreen" style="z-index:12"><h1>العب مع ناس</h1><p>اكتب كود أوضة وابعته لصحابك. كلكم تدخلوا نفس الكود وتشوفوا بعض في المحل والسوق.</p><input id="netname" placeholder="اسمك" maxlength="14" style="font:bold 20px Tahoma;padding:10px;border-radius:10px;border:0;text-align:center;width:220px"><input id="netcode" placeholder="كود الأوضة" maxlength="8" style="font:bold 24px Tahoma;padding:10px;border-radius:10px;border:0;text-align:center;width:220px;direction:ltr;text-transform:uppercase"><button id="netgo">ادخل</button><p id="netmsg" class="small"></p><button id="netclose" style="background:#a8472a;font-size:18px">رجوع</button></div>
  <div class="screen" id="over"><h1>المحل قفل!</h1><p id="final"></p><button id="again">العب تاني</button></div>
 </div>
-<script>window.__NET_URL='';</script>
+<script>window.__NET_URL='wss://abu-kalthoum-relay.atrww07410.workers.dev';</script>
 <script>Promise.all(['p1.txt','p2.txt','p3.txt'].map(function(u){return fetch(u).then(function(r){return r.text().then(function(t){return t.replace(/\n$/,'')})})})).then(function(a){var s=document.createElement('script');s.text=a.join('');document.body.appendChild(s);['p4.txt','p5.txt'].forEach(function(u){fetch(u).then(function(r){return r.ok?r.text():''}).then(function(t){if(t){var q=document.createElement('script');q.text=t;document.body.appendChild(q)}}).catch(function(){})})}).catch(function(){document.getElementById('menu').innerHTML='<h1>مشكلة في التحميل</h1><p>اعمل تحديث للصفحة وجرّب تاني.</p>'})</script>
 </body>
 </html>
