@@ -11,40 +11,49 @@ html,body{margin:0;height:100%;background:#2b1a0e;font-family:Tahoma,"Noto Naskh
 #stage{position:fixed;inset:0;overflow:hidden}
 canvas{display:block;width:100%;height:100%}
 #top{position:absolute;top:6px;left:6px;right:6px;display:flex;gap:6px;align-items:center;pointer-events:none;font-weight:bold;text-shadow:0 1px 3px #000;flex-wrap:wrap}
-.pill{background:rgba(40,20,5,.75);border-radius:18px;padding:3px 10px;font-size:14px;white-space:nowrap}
+.pill{background:rgba(40,20,5,.78);border-radius:18px;padding:4px 12px;font-size:18px;white-space:nowrap}
 #hearts{color:#ff5a5a;letter-spacing:1px}
-#mute{pointer-events:auto;background:rgba(40,20,5,.75);border:0;color:#fff;border-radius:18px;padding:3px 9px;font-size:14px;margin-inline-start:auto}
-#stock{position:absolute;top:36px;right:6px;left:140px;display:flex;flex-wrap:wrap;gap:4px;pointer-events:none}
-.chip{background:rgba(255,248,230,.92);color:#3b2410;border-radius:12px;padding:1px 6px 1px 4px;font-size:11px;font-weight:bold;display:flex;align-items:center;gap:2px;border:1.5px solid #c98a3c}
-.chip svg{width:16px;height:16px}
+#mute,#mapbtn{pointer-events:auto;background:rgba(40,20,5,.78);border:0;color:#fff;border-radius:18px;padding:4px 12px;font:bold 17px Tahoma,Arial,sans-serif}#mute{margin-inline-start:auto}#mapbtn{background:#2b6cb0}
+#stock{position:absolute;top:76px;right:6px;left:150px;display:flex;flex-wrap:wrap;gap:4px;pointer-events:none}
+.chip{background:rgba(255,248,230,.94);color:#3b2410;border-radius:12px;padding:1px 7px 1px 4px;font-size:15px;font-weight:bold;display:flex;align-items:center;gap:2px;border:1.5px solid #c98a3c}
+.chip svg{width:22px;height:22px}
 .chip.low{background:#ffd0c8;border-color:#d02020}
 .chip.raw{background:#e6efd2}
-#mini{position:absolute;top:36px;left:6px;width:128px;height:52px;border-radius:8px;border:2px solid #c98a3c;background:rgba(40,20,5,.6)}
+#mini{position:absolute;top:76px;left:6px;width:138px;height:56px;pointer-events:auto;border-radius:8px;border:2px solid #c98a3c;background:rgba(40,20,5,.6)}
 #bubbles,#tags{position:absolute;inset:0;pointer-events:none;overflow:hidden}
-.bubble{position:absolute;transform:translate(-50%,-100%);background:#fff8e6;color:#3b2410;border:2px solid #7a3b12;border-radius:10px;padding:3px 5px 5px;width:max-content;max-width:112px;text-align:center;font-size:9.5px;line-height:1.15}
+.bubble{position:absolute;transform:translate(-50%,-100%);background:#fff8e6;color:#3b2410;border:2px solid #7a3b12;border-radius:10px;padding:4px 7px 6px;width:max-content;max-width:156px;text-align:center;font-size:14px;line-height:1.3;font-weight:bold}.who{font-size:12px;color:#7a3b12}.say{margin:1px 0 3px}
 .bubble:after{content:"";position:absolute;left:50%;bottom:-8px;margin-left:-6px;border:6px solid transparent;border-top-color:#7a3b12;border-bottom:0}
 .items{display:flex;flex-wrap:wrap;justify-content:center;gap:2px}
-.it{width:32px}
-.it svg{width:22px;height:22px;display:block;margin:0 auto}
-.bar{height:6px;background:#d8c7a0;border-radius:4px;margin-top:3px;overflow:hidden}
+.it{min-width:46px;font-size:13px}
+.it svg{width:30px;height:30px;display:block;margin:0 auto}
+.bar{height:8px;background:#d8c7a0;border-radius:4px;margin-top:3px;overflow:hidden}
 .bar i{display:block;height:100%;background:#3fae3f;width:100%}
-.tag{position:absolute;transform:translate(-50%,-100%);font-size:11px;font-weight:bold;background:rgba(40,20,5,.8);border-radius:8px;padding:1px 6px;white-space:nowrap}
-.tbar{position:absolute;transform:translate(-50%,-100%);width:84px;background:rgba(40,20,5,.85);border-radius:8px;padding:3px 4px;font-size:10px;text-align:center;font-weight:bold}
+.tag{position:absolute;transform:translate(-50%,-100%);font-size:14px;font-weight:bold;background:rgba(40,20,5,.8);border-radius:8px;padding:1px 6px;white-space:nowrap}
+.tbar{position:absolute;transform:translate(-50%,-100%);width:104px;background:rgba(40,20,5,.85);border-radius:8px;padding:3px 4px;font-size:14px;text-align:center;font-weight:bold}
 .tbar .tr{position:relative;height:9px;background:#8a6a3a;border-radius:5px;margin-top:2px;overflow:hidden}
 .tbar .gz{position:absolute;top:0;bottom:0;background:#3fcf3f;opacity:.85}
 .tbar .tp{position:absolute;top:-1px;bottom:-1px;width:3px;background:#fff}
-#toast{position:absolute;left:50%;bottom:150px;transform:translateX(-50%);background:rgba(255,248,230,.96);color:#3b2410;border-radius:14px;padding:6px 14px;font-weight:bold;font-size:15px;opacity:0;transition:opacity .25s;pointer-events:none;border:2px solid #7a3b12;max-width:92%;text-align:center}
-#banner{position:absolute;left:0;right:0;top:100px;text-align:center;font-weight:bold;font-size:17px;padding:5px 0;display:none;pointer-events:none;text-shadow:0 1px 3px #000;background:linear-gradient(90deg,transparent,rgba(200,60,20,.92),transparent)}
+#toast{position:absolute;left:50%;bottom:200px;transform:translateX(-50%);background:rgba(255,248,230,.96);color:#3b2410;border-radius:14px;padding:8px 16px;font-weight:bold;font-size:19px;opacity:0;transition:opacity .25s;pointer-events:none;border:2px solid #7a3b12;max-width:92%;text-align:center}
+#banner{position:absolute;left:0;right:0;top:190px;text-align:center;font-weight:bold;font-size:20px;padding:5px 0;display:none;pointer-events:none;text-shadow:0 1px 3px #000;background:linear-gradient(90deg,transparent,rgba(200,60,20,.92),transparent)}
 #stickzone{position:absolute;left:0;bottom:0;width:55%;height:45%;touch-action:none}
 #stick{position:absolute;left:22px;bottom:26px;width:116px;height:116px;border-radius:50%;background:rgba(255,255,255,.18);border:3px solid rgba(255,255,255,.5);touch-action:none}
 #knob{position:absolute;left:34px;top:34px;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.7)}
-#act{position:absolute;right:20px;bottom:30px;width:104px;height:104px;border-radius:50%;background:#2e9b3e;border:4px solid #fff;color:#fff;font:bold 15px/1.2 Tahoma,Arial,sans-serif;padding:4px;box-shadow:0 3px 10px rgba(0,0,0,.5)}
-#act.off{background:#6b6b6b;opacity:.75}
-#act:active{transform:scale(.95)}
+#acts{position:absolute;right:10px;bottom:16px;width:min(190px,50%);display:flex;flex-direction:column-reverse;gap:8px;z-index:4}
+.ab{background:#2e9b3e;color:#fff;border:3px solid #fff;border-radius:16px;font:bold 18px/1.2 Tahoma,Arial,sans-serif;padding:11px 8px;box-shadow:0 3px 10px rgba(0,0,0,.5)}
+.ab.main{padding:16px 8px;font-size:20px;background:#d9730d}
+.ab.off{background:#6b6b6b;opacity:.8}
+.ab:active{transform:scale(.95)}
+#mission{position:absolute;left:0;right:0;top:42px;background:rgba(200,90,10,.9);text-align:center;font-weight:bold;font-size:17px;padding:3px 8px;pointer-events:none;z-index:3}
+#fade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;transition:opacity .5s;z-index:9;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:bold}
+#bigmap{width:94%;max-width:720px;border:4px solid #c98a3c;border-radius:12px;background:#d8c58f}
+#mapgo{display:flex;flex-direction:column;gap:10px;width:min(360px,92%)}
+#mapgo button{margin:0;font-size:22px;display:flex;flex-direction:column;align-items:center;gap:2px}
+#mapgo button.here{background:#6b6b6b}
+#mapgo small{font-size:14px;font-weight:normal}
 #panel{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(340px,92%);background:#fff3d6;color:#3b2410;border:3px solid #7a3b12;border-radius:14px;padding:12px;display:none;z-index:6;max-height:80%;overflow:auto}
-#panel h3{margin:0 0 8px;font-size:17px;text-align:center}
-.row{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:6px 0;font-size:13px;font-weight:bold}
-.row button,.pb{background:#2e9b3e;color:#fff;border:0;border-radius:10px;padding:7px 10px;font:bold 13px Tahoma,Arial,sans-serif}
+#panel h3{margin:0 0 8px;font-size:22px;text-align:center}
+.row{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:6px 0;font-size:17px;font-weight:bold}
+.row button,.pb{background:#2e9b3e;color:#fff;border:0;border-radius:10px;padding:10px 14px;font:bold 17px Tahoma,Arial,sans-serif}
 .row button.no{background:#999}
 .pb.alt{background:#a8472a}
 #bargain{margin:8px 0;display:none}
@@ -56,6 +65,7 @@ canvas{display:block;width:100%;height:100%}
 .screen p{margin:0;max-width:340px;line-height:1.55;font-size:15px}
 .screen button{background:#2e9b3e;color:#fff;border:0;border-radius:14px;padding:11px 32px;font:bold 21px Tahoma,Arial,sans-serif;margin-top:6px}
 .small{font-size:12.5px!important;opacity:.85}
+@media (max-width:520px){.pill{font-size:15px;padding:4px 8px}#mute,#mapbtn{font-size:15px;padding:4px 9px}#top{flex-wrap:nowrap;gap:4px}}
 </style>
 </head>
 <body>
@@ -63,21 +73,24 @@ canvas{display:block;width:100%;height:100%}
  <canvas id="c"></canvas>
  <div id="bubbles"></div><div id="tags"></div>
  <canvas id="mini" width="256" height="104"></canvas>
- <div id="top"><div class="pill">💰 <span id="coins">0</span></div><div class="pill">يوم <span id="day">1</span> · <span id="clock"></span></div><div class="pill" id="hearts"></div><button id="mute">🔊</button></div>
+ <div id="top"><div class="pill">💰 <span id="coins">0</span></div><div class="pill">يوم <span id="day">1</span> · <span id="clock"></span></div><div class="pill" id="hearts"></div><button id="mapbtn">الخريطة</button><button id="mute">🔊</button></div>
  <div id="stock"></div>
  <div id="banner"></div>
  <div id="toast"></div>
  <div id="stickzone"></div>
  <div id="stick"><div id="knob"></div></div>
- <button id="act" class="off">—</button>
+ <div id="acts"></div>
+ <div id="mission"></div>
+ <div id="fade"></div>
  <div id="panel"></div>
  <div class="screen" id="menu" style="display:flex">
   <h1>مطعم أبو كلثوم</h1>
   <p>إنت صاحب محل فول وطعمية. امشي جوه المحل، حضّر الأكل، وقدّمه للزباين.</p>
   <p>اقلي الطعمية في الوقت الصح، اطبخ الفول، ولما الخامات تخلص ركّب العربية وروح السوق تشتري. وبالفلوس وظّف مساعدين يشتغلوا معاك.</p>
   <button id="play">ابدأ الشغل</button>
-  <p class="small">الموبايل: الدايرة الشمال للحركة، والزرار الأخضر للفعل. الكمبيوتر: الأسهم أو WASD للحركة، وE أو المسافة للفعل.</p>
+  <p class="small">الموبايل: الدايرة الشمال للحركة، وأزرار الفعل على اليمين بتظهر حسب المكان. زرار الخريطة فوق للسفر بين المحل والسوق. الكمبيوتر: الأسهم أو WASD للحركة، وE أو المسافة للفعل.</p>
  </div>
+ <div class="screen" id="mapscreen"><h1>الخريطة</h1><canvas id="bigmap" width="720" height="240"></canvas><div id="mapgo"></div><button id="mapclose" style="background:#a8472a">رجوع للعبة</button></div>
  <div class="screen" id="over"><h1>المحل قفل!</h1><p id="final"></p><button id="again">العب تاني</button></div>
 </div>
 <script>Promise.all(['p1.txt','p2.txt','p3.txt'].map(function(u){return fetch(u).then(function(r){return r.text()})})).then(function(a){var s=document.createElement('script');s.text=a.join('\n');document.body.appendChild(s)}).catch(function(){document.getElementById('menu').innerHTML='<h1>مشكلة في التحميل</h1><p>اعمل تحديث للصفحة وجرّب تاني.</p>'})</script>
